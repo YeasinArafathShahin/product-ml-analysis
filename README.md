@@ -76,6 +76,6 @@ Python, pandas, scikit-learn, matplotlib, seaborn
 
 ## About Me
 
-**Samrina Sarkar Sammi** — M2 Data Science & Network Intelligence student, Télécom SudParis
+**Yeasin Arafath** — MSc Computer Technology (Master of Electronic &amp; Information Engineering), Harbin Institute of Technology Shenzhen Graduate School (Shenzhen/China)
 
-[LinkedIn](https://www.linkedin.com/in/samrina-sarkar-sammi-a8b716424/) · [GitHub](https://github.com/samrinasarkar-sammi) · samrinasarkar@gmail.com
+[LinkedIn](https://www.linkedin.com/in/yeasin-arafath-shahin/) · yeasinarfatshahinbu@gmail.com
